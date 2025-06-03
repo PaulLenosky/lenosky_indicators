@@ -1,23 +1,61 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
+.hero {
   position: relative;
+  height: 100vh;
   overflow: hidden;
-}
-
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
-}
-
-.buttons {
+  background: #000;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
+}
+
+.centerText {
+  z-index: 2;
+  text-align: center;
+}
+
+.title {
+  font-size: 6vw;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.title span {
+  display: block;
+  font-size: 4vw;
+  font-weight: 300;
+  color: #bbb;
+}
+
+
+
+.canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.button {
+  margin-top: 2rem;
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  border: 2px solid #ffffffcc;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.2rem;
+  font-family: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-decoration: none;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.button:hover {
+  background-color: black;
+  border-color: white;
+  color: #fff;
+  transform: scale(1.05);
 }
